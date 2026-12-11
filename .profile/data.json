@@ -1,5 +1,5 @@
 {
- "key": "fa7cdfcc",
+ "key": "2e80350d",
  "stars": 4,
  "contributions": 88,
  "repos": 12,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
