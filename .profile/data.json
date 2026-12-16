@@ -1,8 +1,8 @@
 {
- "key": "ce0a71cf",
+ "key": "3290df52",
  "stars": 4,
- "contributions": 89,
- "repos": 13,
+ "contributions": 88,
+ "repos": 12,
  "followers": 4,
  "languages": [
   [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 14,
     "today": false
    },
@@ -212,15 +212,6 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "ios",
-   "url": "https://github.com/Kidknightik/ios",
-   "text": "Patchgram Client for iOS",
-   "fork": true,
-   "stars": 0,
-   "language": "Swift",
    "topics": []
   },
   {
